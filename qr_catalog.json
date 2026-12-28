@@ -1,0 +1,15 @@
+﻿{
+  "exported_at": "2026-12-28T15:02:46",
+  "store": "سينا دينت",
+  "PROGRAMSITTING": {"store_name": "سينا دينت", "phone1": "01100107585", "phone2": "01050826778", "address": "جنوب سيناء - الطور", "currency": "ج.م"},
+  "items": [
+    {"qr_code": "APXQR-000001", "token": "7YWK269ZDE4Y8V3DF92C6H92", "name": "عضه    bite", "category": "تركيبات متحركة", "unit": "خدمة", "price": 100.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""},
+    {"qr_code": "APXQR-000002", "token": "FWH5MWV4W4S8ZBP33MHPEE6Z", "name": "اسبشيال تراى", "category": "تركيبات متحركة", "unit": "خدمة", "price": 120.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""},
+    {"qr_code": "APXQR-000003", "token": "H2MNYUUC7KRMFRT2PN5264KS", "name": "صب   casting", "category": "الصب والنماذج", "unit": "خدمة", "price": 30.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""},
+    {"qr_code": "APXQR-000004", "token": "ASLUQ3CUW5MYYUSWBH2QFU6X", "name": "بروفا", "category": "تركيبات متحركة", "unit": "خدمة", "price": 100.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""},
+    {"qr_code": "APXQR-000007", "token": "CWPD2ZB47LLCE9VVXJN47KKQ", "name": "crown", "category": "تركيبات ثابتة", "unit": "خدمة", "price": 550.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""},
+    {"qr_code": "APXQR-000008", "token": "E3TVCXACH3KRUPZUKLAFY9YG", "name": "speace", "category": "تقويم الاسنان", "unit": "خدمة", "price": 270.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "سبيس منتانير", "image_url": ""},
+    {"qr_code": "APXQR-000009", "token": "8SS346TV7MF4DSYQ7E758ZKN", "name": "شحن", "category": "الصب والمعادن", "unit": "خدمة", "price": 100.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""},
+    {"qr_code": "APXQR-000010", "token": "AXWLF4S5H4EHT84PTFSGZQYE", "name": "صب مع تراي", "category": "الصب والنماذج", "unit": "خدمة", "price": 120.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": ""}
+  ]
+}
