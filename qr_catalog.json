@@ -1,7 +1,7 @@
 {
-  "exported_at": "2026-12-28T16:51:04",
+  "exported_at": "2026-12-28T17:06:57",
   "store": "سينا دينت",
-  "PROGRAMSITTING": {"store_name": "سينا دينت", "phone1": "01100107585", "phone2": "01050826778", "address": "جنوب سيناء - الطور", "currency": "ج.م"},
+  "PROGRAMSITTING": {"store_name": "سينا دينت", "phone1": "01006729278", "phone2": "01006729278", "address": "جنوب سيناء - الطور", "currency": "ج.م"},
   "items": [
     {"qr_code": "APXQR-000001", "token": "7YWK269ZDE4Y8V3DF92C6H92", "name": "عضه    bite", "category": "تركيبات متحركة", "unit": "خدمة", "price": 100.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": "https://mohammednasser24042-wq.github.io/apexora-qr-catalog-003/images/APXQR-000001.jpg"},
     {"qr_code": "APXQR-000002", "token": "FWH5MWV4W4S8ZBP33MHPEE6Z", "name": "اسبشيال تراى", "category": "تركيبات متحركة", "unit": "خدمة", "price": 120.00, "prices": [], "currency": "ج.م", "stock_status": "متوفر", "colors": "", "note": "", "image_url": "https://mohammednasser24042-wq.github.io/apexora-qr-catalog-003/images/APXQR-000002.jpg"},
